@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Smart College of Technology &amp; Management — Knowledge Park, Greater Noida</title>
+  <title>Smart College Portal — Knowledge Park, Greater Noida</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -170,6 +170,12 @@
         <li class="nav-item"><a href="student-services.html">STUDENT CORNER</a></li>
         <li class="nav-item"><a href="contact.html">CONTACT US</a></li>
       </ul>
+      <div class="site-search" role="search">
+        <label class="sr-only" for="site-search-input">Search the Smart College portal</label>
+        <input id="site-search-input" type="search" placeholder="Search portal..." autocomplete="off" aria-controls="site-search-results" aria-expanded="false" />
+        <button class="site-search-button" type="button" aria-label="Search">&#128269;</button>
+        <div id="site-search-results" class="site-search-results" role="listbox" aria-label="Search results"></div>
+      </div>
     </nav>
   </div>
 
@@ -190,7 +196,7 @@
   </div>
 
   <header class="hero">
-    <h1>Smart College of Technology &amp; Management</h1>
+    <h1>Smart College Portal</h1>
     <p>Premier Engineering &amp; Management Institution in Delhi-NCR &bull; AKTU Code 192</p>
     <p><strong>NAAC 'A+' Grade &bull; NBA Accredited &bull; NIRF Top 200 Engineering Band</strong></p>
     <div class="hero-actions">
@@ -396,6 +402,7 @@
     </p>
   </footer>
 
+  <script src="search.js"></script>
 </body>
 
 </html>

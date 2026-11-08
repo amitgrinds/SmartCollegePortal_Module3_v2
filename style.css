@@ -42,7 +42,7 @@ img { display: block; max-width: 100%; height: auto; }
   --shadow-lg: 0 16px 40px rgba(15, 31, 61, 0.12);
   --radius: 12px;
   --radius-sm: 8px;
-  --max: 1200px;
+  --max: 1320px;
   --gutter: max(20px, calc((100% - var(--max)) / 2));
 
   --font: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -54,7 +54,12 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: var(--paper);
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(circle at 8% 18%, rgba(229, 157, 36, 0.12) 0 2px, transparent 3px),
+    radial-gradient(circle at 92% 72%, rgba(27, 53, 102, 0.10) 0 2px, transparent 3px),
+    linear-gradient(135deg, rgba(255,255,255,0.72), rgba(244,246,250,0.95));
+  background-size: 32px 32px, 42px 42px, auto;
   color: var(--ink);
   font-family: var(--font);
   font-size: 16px;
@@ -178,20 +183,27 @@ header p strong {
 header.hero {
   min-height: 380px;
   padding: 56px var(--gutter) 60px;
-  background: radial-gradient(circle at 85% 30%, #1e3f7a, #0b172e);
+  background: var(--navy);
 }
 header.hero::after { display: none; }
 header.hero::before {
   content: "";
+  display: block;
   position: absolute;
-  top: 0; right: 0; bottom: 0;
-  width: 48%;
-  background: #dbe4ee url("assets/images/campus.svg") center / cover no-repeat;
-  clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%);
-  opacity: 0.9;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 72%;
+  background:
+    linear-gradient(90deg, rgba(7, 24, 49, 0.12), rgba(7, 24, 49, 0)),
+    url("assets/images/campus-hero.png") right center / cover no-repeat;
+  clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);
 }
 header.hero > * { position: relative; z-index: 1; max-width: 52%; }
 header.hero h1 { font-size: clamp(32px, 4.5vw, 46px); margin-bottom: 12px; line-height: 1.15; }
+.hero h1 { text-shadow: 0 3px 18px rgba(0, 0, 0, 0.22); }
+.hero::after { content: ""; display: block; position: absolute; width: 210px; height: 210px; right: 29%; bottom: -135px; border: 2px solid rgba(255, 210, 105, 0.35); border-radius: 50%; box-shadow: 0 0 0 18px rgba(255, 210, 105, 0.06), 0 0 0 38px rgba(255, 210, 105, 0.04); }
+header.hero::after { display: block; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px !important; }
 
 .btn {
@@ -212,21 +224,24 @@ header.hero h1 { font-size: clamp(32px, 4.5vw, 46px); margin-bottom: 12px; line-
 
 /* ---------- 6. NAVIGATION & GL BAJAJ MEGA-MENU ---------- */
 .nav-wrapper {
-  position: relative;
+  position: sticky;
+  top: 0;
   background: #4a150c; /* GL Bajaj deep burgundy navbar */
   border-bottom: 3px solid var(--amber);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.20);
   z-index: 999;
 }
 
 nav.main-nav {
   display: flex;
   align-items: center;
+  gap: 12px;
   padding: 0 10px;
   margin: 0;
-  background: transparent;
+  background: linear-gradient(90deg, rgba(74, 21, 12, 0.98), rgba(101, 29, 15, 0.98));
   border-bottom: none;
   box-shadow: none;
+  transition: padding var(--t);
 }
 .site-logo {
   flex: 0 0 88px;
@@ -241,6 +256,7 @@ nav.main-nav {
   width: 88px;
   height: 88px;
   object-fit: contain;
+  transition: width var(--t), height var(--t);
 }
 .nav-menu {
   display: flex;
@@ -252,19 +268,80 @@ nav.main-nav {
   width: auto;
   min-width: 0;
   flex-wrap: nowrap;
+  justify-content: center;
+  gap: 1px;
 }
+
+.site-search {
+  position: relative;
+  flex: 0 0 220px;
+  margin-left: 10px;
+  z-index: 1002;
+}
+
+.site-search input {
+  width: 100%;
+  height: 38px;
+  padding: 8px 38px 8px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.site-search input:focus { border-color: var(--amber); box-shadow: 0 0 0 3px rgba(229, 157, 36, 0.28); }
+.site-search-button {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-bottom: 0;
+  background: var(--amber);
+  color: var(--navy);
+  font-size: 16px;
+  line-height: 1;
+}
+.site-search-button:hover { background: #f5b244; }
+.site-search-results {
+  position: absolute;
+  top: calc(100% + 9px);
+  right: 0;
+  width: min(390px, 90vw);
+  max-height: min(70vh, 430px);
+  overflow-y: auto;
+  display: none;
+  padding: 8px;
+  background: #fff;
+  border-top: 4px solid var(--amber);
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.25);
+}
+.site-search-results.is-visible { display: block; }
+.search-result { display: block; padding: 11px 12px; border-radius: 6px; color: var(--navy); text-decoration: none; }
+.search-result:hover { background: #fff7ed; color: var(--navy-2); }
+.search-result strong, .search-result span { display: block; }
+.search-result strong { font-size: 14px; }
+.search-result span { margin-top: 3px; color: var(--muted); font-size: 12px; line-height: 1.35; }
+.search-empty { padding: 14px 12px; color: var(--muted); font-size: 13px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
 .nav-item {
   position: relative;
   list-style: none;
   margin: 0;
+  flex: 1 1 auto;
 }
 
 .nav-item > a {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
-  padding: 12px 7px;
+  padding: 12px 9px;
   color: #ffffff;
   font-size: 10px;
   font-weight: 700;
@@ -276,6 +353,14 @@ nav.main-nav {
   border-right: 1px solid rgba(255, 255, 255, 0.12);
   background: none;
 }
+
+/* Compact sticky navigation after the user starts scrolling. */
+.nav-compact .nav-wrapper { box-shadow: 0 5px 18px rgba(0, 0, 0, 0.28); }
+.nav-compact .site-logo { flex-basis: 68px; }
+.nav-compact .site-logo img { width: 68px; height: 68px; }
+.nav-compact .nav-item > a { padding-top: 9px; padding-bottom: 9px; }
+.nav-compact .site-search input { height: 34px; }
+.nav-compact .site-search-button { top: 2px; width: 30px; height: 30px; }
 
 .nav-item:first-child > a {
   border-left: 1px solid rgba(255, 255, 255, 0.12);
@@ -395,7 +480,13 @@ main {
   width: min(100% - 40px, var(--max));
   margin: 0 auto;
   padding: 28px 0 64px;
+  position: relative;
 }
+
+main::before,
+main::after { content: ""; position: absolute; pointer-events: none; border-radius: 50%; z-index: -1; }
+main::before { width: 170px; height: 170px; top: 5px; left: -95px; background: rgba(229, 157, 36, 0.11); }
+main::after { width: 230px; height: 230px; right: -145px; bottom: 120px; background: rgba(27, 53, 102, 0.08); }
 
 /* breadcrumb */
 main > p:first-child {
@@ -422,13 +513,19 @@ main > p:not(:first-child):has(strong) strong { color: #7a4a0f; }
 
 /* ---------- 8. SECTION HEADINGS ---------- */
 section {
+  position: relative;
+  overflow: hidden;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 28px 32px;
   margin: 22px 0;
   box-shadow: var(--shadow);
+  transition: transform var(--t), box-shadow var(--t), border-color var(--t);
 }
+
+section::before { content: ""; position: absolute; top: 0; right: 0; width: 86px; height: 5px; background: linear-gradient(90deg, transparent, var(--amber)); border-radius: 0 0 0 8px; opacity: 0.8; }
+section:hover { border-color: rgba(229, 157, 36, 0.48); box-shadow: var(--shadow-lg); }
 
 section:first-of-type { border-top: 4px solid var(--amber); }
 
@@ -446,7 +543,9 @@ section p { margin: 10px 0; color: var(--text-soft); }
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 16px;
-  margin: 22px 0 28px;
+  width: 100vw;
+  margin: 22px 0 28px calc(50% - 50vw);
+  padding: 0 var(--gutter);
 }
 
 .stat-card {
@@ -457,8 +556,12 @@ section p { margin: 10px 0; color: var(--text-soft); }
   border-bottom: 4px solid var(--amber);
   text-align: center;
   box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
   transition: transform var(--t), box-shadow var(--t);
 }
+
+.stat-card::after { content: ""; position: absolute; width: 90px; height: 90px; top: -45px; right: -28px; border: 2px solid rgba(255,255,255,0.16); border-radius: 50%; box-shadow: 0 0 0 12px rgba(255,255,255,0.04); }
 
 .stat-card:hover {
   transform: translateY(-4px);
@@ -498,7 +601,11 @@ section p { margin: 10px 0; color: var(--text-soft); }
   padding: 22px;
   border-left: 4px solid var(--navy-2);
   transition: transform var(--t), box-shadow var(--t), border-left-color var(--t);
+  position: relative;
+  overflow: hidden;
 }
+
+.feature-card::after { content: ""; position: absolute; width: 58px; height: 58px; right: -30px; bottom: -30px; border: 2px solid rgba(229, 157, 36, 0.30); border-radius: 50%; }
 
 .feature-card:hover {
   transform: translateY(-3px);
@@ -894,13 +1001,14 @@ footer a:focus-visible { outline-color: #ffde99; }
 /* ---------- 21. RESPONSIVE MEDIA QUERIES ---------- */
 @media (max-width: 900px) {
   header::after { display: none; }
-  header.hero { min-height: 0; padding: 40px var(--gutter); }
+  header.hero { min-height: 0; padding: 40px var(--gutter); background-size: cover; background-position: center; }
   header.hero::before { display: none; }
   header.hero > * { max-width: none; }
   .top-utility-bar { font-size: 11px; padding: 6px 14px; }
   .site-logo { flex-basis: 72px; margin-right: 6px; }
   .site-logo img { width: 72px; height: 72px; }
   .nav-menu { overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; }
+  .site-search { flex-basis: 190px; }
   .nav-item > a { padding: 13px 12px; font-size: 12px; }
   .mega-menu { min-width: 650px; grid-template-columns: repeat(2, 1fr); padding: 18px; }
   section { padding: 24px; }
@@ -918,6 +1026,8 @@ footer a:focus-visible { outline-color: #ffde99; }
   .utility-left, .utility-right { gap: 4px 8px; }
   .accreditation-bar { font-size: 11px; gap: 6px 12px; }
   .nav-menu { overflow-x: auto; flex-wrap: nowrap; }
+  .site-search { flex-basis: 170px; margin-left: 6px; }
+  .site-search input { font-size: 12px; }
   .nav-item > a { padding: 11px 10px; font-size: 11px; }
   .mega-menu { min-width: 320px; width: 92vw; grid-template-columns: 1fr; left: 0 !important; right: auto !important; padding: 16px; }
   main { width: min(100% - 28px, var(--max)); padding: 18px 0 48px; }
