@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Sports ground illustration</title>
+  <desc id="desc">A green sports field with goal posts and a ball.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9eff1"/><stop offset="1" stop-color="#f5f2dd"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#sky)"/><circle cx="660" cy="82" r="42" fill="#f1c46c"/>
+  <path d="M0 260c180-28 320-24 800 0v190H0z" fill="#6dab78"/><path d="M0 335c200-35 480-34 800 0v115H0z" fill="#4f9367"/>
+  <path d="M156 203h160v118H156z" fill="none" stroke="#fff" stroke-width="8"/><path d="M316 203h160v118H316z" fill="none" stroke="#fff" stroke-width="8"/>
+  <circle cx="316" cy="262" r="29" fill="none" stroke="#fff" stroke-width="7"/><path d="M156 245h34v37h-34m286-37h34v37h-34" fill="none" stroke="#fff" stroke-width="7"/>
+  <circle cx="558" cy="347" r="34" fill="#fff7e8"/><path d="M558 320l18 12-7 22h-22l-7-22z" fill="#17364a"/>
+</svg>

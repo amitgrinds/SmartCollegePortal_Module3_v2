@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Library illustration</title>
+  <desc id="desc">Books arranged on a shelf in a calm study space.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#dceff0"/><stop offset="1" stop-color="#f4ead5"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/><circle cx="655" cy="90" r="46" fill="#f1c877"/>
+  <rect x="105" y="118" width="590" height="242" rx="15" fill="#fffaf0"/><rect x="135" y="151" width="530" height="17" rx="5" fill="#8b6247"/>
+  <rect x="147" y="185" width="52" height="123" rx="7" fill="#d96e59"/><rect x="207" y="198" width="45" height="110" rx="6" fill="#e3b14e"/>
+  <rect x="260" y="177" width="58" height="131" rx="7" fill="#478e88"/><rect x="327" y="190" width="48" height="118" rx="6" fill="#7388b0"/>
+  <rect x="385" y="180" width="57" height="128" rx="7" fill="#dc8766"/><rect x="452" y="201" width="44" height="107" rx="6" fill="#6a9b73"/>
+  <rect x="506" y="184" width="57" height="124" rx="7" fill="#e0bd67"/><rect x="573" y="194" width="66" height="114" rx="6" fill="#8b76a8"/>
+  <rect x="135" y="320" width="530" height="17" rx="5" fill="#8b6247"/><path d="M290 392h220l-26 19H316z" fill="#1d6270"/>
+</svg>

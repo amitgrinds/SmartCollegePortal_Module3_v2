@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Laboratory illustration</title>
+  <desc id="desc">A laboratory bench with a microscope and glassware.</desc>
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e4eff5"/><stop offset="1" stop-color="#eef5ee"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/><rect x="110" y="85" width="580" height="230" rx="18" fill="#fff" opacity=".8"/>
+  <rect x="145" y="300" width="510" height="28" rx="7" fill="#246d77"/><path d="M190 328v64m420-64v64" stroke="#17495c" stroke-width="18"/>
+  <path d="M335 245c0-32 28-58 60-58h22v26h-19c-18 0-31 14-31 31v17h-32z" fill="#1d6270"/>
+  <path d="M413 186l42-70 20 12-42 72z" fill="#e0a957"/><path d="M455 116l32-21 21 15-34 23z" fill="#246d77"/>
+  <path d="M347 242h83v20h-83z" fill="#e6c46d"/><path d="M376 262h30v39h-30z" fill="#83b9ba"/>
+  <path d="M535 198h55l-8 86h-39z" fill="#99ced0"/><path d="M540 230h44" stroke="#fff" stroke-width="7"/>
+  <path d="M230 232h45l-6 69h-33z" fill="#e7a98d"/><path d="M237 258h33" stroke="#fff" stroke-width="7"/>
+</svg>
