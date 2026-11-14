@@ -1,10 +1,4 @@
-/* =========================================================
-   SMART COLLEGE INFORMATION PORTAL - style.css
-   Module 3: External CSS (HTML + CSS only, no JS/frameworks)
-   College: Smart College of Technology & Management (Greater Noida)
-   ========================================================= */
 
-/* ---------- 1. CSS RESET AND GLOBAL RULES ---------- */
 *,
 *::before,
 *::after { box-sizing: border-box; }
