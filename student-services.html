@@ -255,6 +255,27 @@
       </div>
     </section>
 
+    <section id="attendance-calculator">
+      <h2>Attendance Planning Calculator</h2>
+      <p>This classroom exercise uses the numbers you enter in this browser tab. It does not connect to college records.</p>
+      <form id="attendance-form" novalidate>
+        <p>
+          <label for="classes-total">Classes conducted</label>
+          <input id="classes-total" name="total" type="number" min="1" step="1" inputmode="numeric" required />
+        </p>
+        <p>
+          <label for="classes-attended">Classes attended</label>
+          <input id="classes-attended" name="attended" type="number" min="0" step="1" inputmode="numeric" required />
+        </p>
+        <p>
+          <label for="attendance-target">Target percentage</label>
+          <input id="attendance-target" name="target" type="number" min="1" max="100" step="any" value="75" required />
+        </p>
+        <p><button type="submit">Calculate attendance</button></p>
+        <p id="attendance-result" role="status" aria-live="polite">Enter your class counts to see a demonstration result.</p>
+      </form>
+    </section>
+
     <section>
       <h2>Online Student Portals</h2>
       <p>

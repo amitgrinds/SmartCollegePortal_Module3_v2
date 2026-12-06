@@ -93,3 +93,11 @@ The names, roll numbers and role titles are copied from the group details in the
 
 
 
+
+## Module 4: JavaScript interaction scope
+
+The existing HTML and CSS are extended with a small external JavaScript file. The site search, responsive menu, front-end enquiry validation and attendance calculation are demonstrations only. They do not send form data or connect to student records. See MODULE-4-DOCUMENTATION.md for the requirement mapping.
+
+## Module 5: Simulated deployment scope
+
+The site is copied to a generated staging folder and served locally to demonstrate deployment and post-deployment review. No domain is registered and no public hosting account is configured. See MODULE-5-DEPLOYMENT.md, TESTING-REPORT.md and MAINTENANCE-PLAN.md.

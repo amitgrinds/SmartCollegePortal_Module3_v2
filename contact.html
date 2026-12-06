@@ -306,10 +306,10 @@
     <section>
       <h2>Online Admission &amp; General Enquiry Form</h2>
       <p>
-        Prospective students, guardians, and visitors may submit inquiries directly using the form below. Our admissions
-        counseling cell responds within 24 working hours.
+        This front-end form is an educational demonstration. It does not send or save enquiries. Verify current contact
+        details through an official college source before using them.
       </p>
-      <form action="#" method="post">
+      <form id="enquiry-form" action="#" method="post">
         <p>
           <label for="fullname">Full Name *</label>
           <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required />
@@ -348,13 +348,14 @@
 
         <p>
           <label for="message">Message / Query *</label>
-          <textarea id="message" name="message" rows="5"
+          <textarea id="message" name="message" rows="5" minlength="10" maxlength="500"
             placeholder="Please specify your query regarding admission eligibility, cutoffs, scholarships, hostels, etc."
             required></textarea>
+          <small id="message-count" class="form-hint">0 / 500 characters</small>
         </p>
 
         <p>
-          <button type="button" disabled>Submit Enquiry (Demo Mode - HTML/CSS Module 3)</button>
+          <button type="submit">Check Enquiry (Demo Only)</button>
         </p>
       </form>
     </section>

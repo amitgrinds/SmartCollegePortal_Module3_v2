@@ -1,48 +1,64 @@
 # Smart College Information Portal
 
-This is the basic HTML version of the Smart College Information Portal project.
+This student capstone is a static multi-page college information website. It demonstrates Modules 1–5 from the Web Designing assignment using HTML, CSS, vanilla JavaScript, and a local deployment simulation. It is an educational project, not an official college website. Check institutional facts, notices, fees, contact details, and policies with an authorized source before relying on them or publishing the site.
 
-Open index.html in a browser. The pages use basic HTML tags and a short CSS file with simple colors and spacing. The code is kept in separate pages so it is easy to read and change. There is no JavaScript or framework.
+## Run the project
 
-## Included pages
+For a quick view, open `index.html` in a browser. To exercise the local storage-free features and deployment simulation consistently:
 
-- index.html - home page and navigation
-- academics.html - academic links and sample timetable table
-- admissions.html - simple admission steps
-- notices.html - sample notices and events table
-- student-services.html - student service directory table
-- campus-life.html - image gallery
-- placements.html - placement and career links
-- about.html - project purpose, users and scope
-- contact.html - contact details and enquiry form layout
+```powershell
+.\deploy.ps1
+node .\server.js
+```
 
-## Module 1 and Module 2
+Then open <http://127.0.0.1:4173/>. Stop the server with `Ctrl+C`. The server only listens on the local computer. `dist/` is generated output and is not committed.
 
-PROJECT-PLAN.md contains the requirement analysis, target users, scope and sitemap. The pages demonstrate headings, paragraphs, lists, links, navigation, tables, images and a form.
+## Pages
 
-All notices and timetable entries are examples, not official updates. The contact form does not send or save information. Replace sample content with faculty-approved or officially verified material before submission.
+| Page | Purpose |
+| --- | --- |
+| `index.html` | Portal home and page navigation |
+| `academics.html` | Academic information, course links, and sample timetable |
+| `admissions.html` | Admission guidance and related links |
+| `notices.html` | Sample notices and events |
+| `student-services.html` | Service directory and attendance planning calculator |
+| `campus-life.html` | Campus facilities and image gallery |
+| `placements.html` | Placement and career information |
+| `about.html` | Project and institution overview |
+| `contact.html` | Contact information and front-end enquiry form demonstration |
 
-## Team roles for Modules 1 and 2
+## Files
 
-| S# | Student name | Roll number | Role in assignment / project | Module 1 and Module 2 responsibilities |
-|---:|---|---|---|---|
-| 1 | Amit Singh | 0261CSE228 | Team Leader & UI Layout | Coordinate the team, plan the page layout, and bring the pages together into one consistent site. |
-| 2 | Aman Kumar Pandey | 0261CSE634 | HTML Webpage Structure | Build the basic HTML structure for the pages using headings, paragraphs, lists, links, tables and semantic sections. |
-| 3 | Aman Parwaz | 0261CSE517 | CSS Styling & Design | Maintain the short beginner-level stylesheet for simple colors, spacing, tables and form controls. |
-| 4 | Amardeep Patel | 0261CSE204 | Forms & Navigation Lead | Add and check links between pages and create the simple contact enquiry form. |
-| 5 | Aman Patel | 0261CSE527 | Documentation & Future Scope | Prepare the project plan, requirements, sitemap, README and a short list of possible future improvements. |
+- `style.css` contains the shared theme, layouts, forms, navigation and responsive rules.
+- `search.js` provides the site search, small-screen menu, form validation and attendance calculator.
+- `deploy.ps1` prepares a local staging copy; `server.js` serves that staged copy for the Module 5 simulation.
+- `tests/smoke-check.cjs` runs small dependency-free checks for the JavaScript calculation and search index.
+- `PROJECT-PLAN.md` records requirements and the sitemap.
+- `MODULE-4-DOCUMENTATION.md` maps the JavaScript to the syllabus.
+- `MODULE-5-DEPLOYMENT.md` explains staging and hosting concepts.
+- `TESTING-REPORT.md` records checks made against the staged site.
+- `MAINTENANCE-PLAN.md` lists content, code, and release tasks.
+- `CAPSTONE-REPORT.md` organizes the integrated project report using the assignment's requested structure.
 
-These names, roll numbers and role titles follow the group details in the topic approval form. The work listed here is limited to Modules 1 and 2.
+## Demo data and privacy
 
+Notices, schedules, institutional details, staff names, statistics, and contact entries in the existing pages may be samples and have not all been independently verified. The enquiry form does not transmit or store entered details. The attendance calculator does not connect to student records. There is no login, database, payment feature, or official ERP connection.
 
+## Team information on the existing project plan
 
+The following assignment roles are copied from the original project documentation. Confirm names, roll numbers, and contributions with the team before submitting a report.
 
-HTML-ONLY VERSION
-- CSS has been removed.
-- JavaScript has not been added.
-- The project is kept for Module 1 and Module 2 only.
-- HTML navigation, tables, forms, links and image gallery are retained.
+| Student | Roll number | Original Modules 1–2 role |
+| --- | --- | --- |
+| Amit Singh | 0261CSE228 | Team Leader & UI Layout |
+| Aman Kumar Pandey | 0261CSE634 | HTML Webpage Structure |
+| Aman Parwaz | 0261CSE517 | CSS Styling & Design |
+| Amardeep Patel | 0261CSE204 | Forms & Navigation Lead |
+| Aman Patel | 0261CSE527 | Documentation & Future Scope |
 
+## References
 
-## Module 3 CSS Update
-Module 3 adds an external `style.css` with typography, color theme, page layout, box model, responsive navigation, readable tables, gallery cards, form styling and mobile-friendly media queries. The design is intentionally student-first and neutral: research of information-heavy college portals such as NIET, KCC and GL Bajaj informed the focus on clear hierarchy, scanability, consistent navigation and mobile usability rather than copying any one college website.
+- Assignment: `CP_Web Designing (1).pdf`, supplied with the project.
+- MDN Web Docs, [HTML form validation](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation) and [`reportValidity()`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/reportValidity).
+- MDN Web Docs, [`addEventListener()`](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener).
+- GitHub Docs, [configuring a Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) and [securing Pages with HTTPS](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https).
