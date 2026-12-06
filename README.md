@@ -62,3 +62,7 @@ The following assignment roles are copied from the original project documentatio
 - MDN Web Docs, [HTML form validation](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation) and [`reportValidity()`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/reportValidity).
 - MDN Web Docs, [`addEventListener()`](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener).
 - GitHub Docs, [configuring a Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) and [securing Pages with HTTPS](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https).
+
+## Additional interactive features
+
+`features.js` adds notice filters and bookmarks, timetable day/branch controls, document checklist progress, an enlarged gallery viewer, sample opportunity filters, service search and persistent appearance selection. See MODULE-4-DOCUMENTATION.md for storage behavior and TESTING-REPORT.md for verification limits.

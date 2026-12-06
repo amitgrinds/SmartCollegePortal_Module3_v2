@@ -32,3 +32,7 @@ node .\server.js
 ```
 
 With the server running, open `http://127.0.0.1:4173/` and test the browser-only features. Stop the server with `Ctrl+C`.
+
+## Additional feature verification
+
+The extended features in `features.js` passed a jsdom DOM simulation covering empty search results, notice bookmark persistence after reload, checklist progress/persistence, combined placement filters, service filtering, timetable day selection, gallery open/next/close handlers, and theme persistence across pages. Native dialog methods were stubbed for this simulation, so native focus trapping and rendered layout are not claimed as tested. JavaScript syntax and the existing seven calculation/search behavior cases also passed. The staging package now contains 18 files, including `features.js`.

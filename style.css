@@ -1070,3 +1070,27 @@ footer a:focus-visible { outline-color: #ffde99; }
   .stat-card:hover,
   .feature-card:hover { transform: none; }
 }
+
+/* Interactive portal features */
+[hidden] { display: none !important; }
+.feature-toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: 14px; margin: 16px 0; }
+.feature-toolbar label { flex: 1 1 180px; margin: 0; }
+.feature-toolbar label input, .feature-toolbar label select { margin-top: 6px; }
+.theme-toolbar { justify-content: flex-end; }
+.theme-toolbar label { flex: 0 1 180px; }
+.checklist-item { display: flex; align-items: center; gap: 12px; margin: 12px 0; }
+.checklist-item input { width: 20px; height: 20px; flex: 0 0 20px; }
+progress { width: 100%; height: 20px; accent-color: var(--amber); }
+.today-row { outline: 2px solid var(--amber); outline-offset: -2px; }
+.gallery-open { display: block; width: 100%; padding: 0; border: 0; border-radius: 0; background: transparent; }
+.gallery-dialog { width: min(850px, 92vw); max-height: 90vh; overflow: auto; margin: auto; padding: 24px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); }
+.gallery-dialog::backdrop { background: rgba(0,0,0,.75); }
+.gallery-dialog > img { width: 100%; max-height: 60vh; object-fit: contain; }
+html[data-theme='dark'] { color-scheme: dark; --ink:#e7edf7; --muted:#b2bfd3; --paper:#111b2b; --surface:#1a273a; --line:#40516a; --text-soft:#ced8e8; --row-alt:#223148; --amber-soft:#3b2d19; --green-soft:#183b31; --green:#8eddbb; }
+html[data-theme='dark'] body { background-image:none; }
+html[data-theme='dark'] section h2, html[data-theme='dark'] .feature-card h3, html[data-theme='dark'] label, html[data-theme='dark'] caption, html[data-theme='dark'] tbody th, html[data-theme='dark'] .gallery-card p, html[data-theme='dark'] .intro p:first-of-type { color:var(--ink); }
+html[data-theme='dark'] main a { color:#a9ccff; }
+html[data-theme='dark'] .mega-menu, html[data-theme='dark'] .site-search-results { background:var(--surface); }
+html[data-theme='dark'] .mega-col a, html[data-theme='dark'] .search-result { color:var(--ink); }
+html[data-theme='dark'] .mega-col a:hover, html[data-theme='dark'] .search-result:hover { background:var(--paper); }
+html[data-theme='dark'] .recruiter-badge { color:var(--ink); }

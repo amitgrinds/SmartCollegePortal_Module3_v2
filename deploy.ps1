@@ -16,6 +16,7 @@ New-Item -ItemType Directory -Path $stagePath | Out-Null
 Get-ChildItem -LiteralPath $siteRoot -Filter '*.html' -File | Copy-Item -Destination $stagePath
 Copy-Item -LiteralPath (Join-Path $siteRoot 'style.css') -Destination $stagePath
 Copy-Item -LiteralPath (Join-Path $siteRoot 'search.js') -Destination $stagePath
+Copy-Item -LiteralPath (Join-Path $siteRoot 'features.js') -Destination $stagePath
 Copy-Item -LiteralPath (Join-Path $siteRoot 'assets') -Destination $stagePath -Recurse
 
 Write-Host "Static site staged at $stagePath"

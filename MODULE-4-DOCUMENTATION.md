@@ -36,3 +36,9 @@ For example, 80 attended out of 100 classes is 80%. At an 85% target, `(0.85*100
 The form uses native HTML constraints and the browser's `reportValidity()` interface to display invalid-field messages. MDN documents `reportValidity()` as interactive validation that returns whether constraints pass and displays uncancelled validation failures: <https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/reportValidity>.
 
 Interaction handlers use `addEventListener()` so behavior stays separate from markup; MDN documents it as the standard method for registering event listeners: <https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener>.
+
+## Extended JavaScript features
+
+`features.js` progressively enhances all nine pages. Notices support text/category filters, date sorting and persistent bookmarks. Academics filters the existing CSE sample by day and highlights today in India time; selecting ECE shows that no schedule has been supplied. Admissions has a persistent document checklist and progress indicator. Campus Life has an accessible native gallery dialog with previous/next, arrow keys, Escape and focus return. Placements contains explicitly fictional opportunities with keyword, type and branch filters. Student Services searches the existing directory. Appearance selection persists across pages on the same origin.
+
+Only theme, notice reference IDs and checklist item IDs are stored under `scp.*` localStorage keys. Storage errors show a visible message; enquiry details are not stored. Existing content remains available if JavaScript is disabled.
